@@ -1,0 +1,9 @@
+#ejercicio2
+productos = int(input("Ingrese cantidad de productos: "))
+
+if productos < 5:
+    print("No se permiten compras inferiores a 5 productos")
+elif productos <= 15:
+    print("El costo de envío es de $200")
+else:
+    print("El envío es gratuito")
